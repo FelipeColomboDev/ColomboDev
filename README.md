@@ -3,8 +3,8 @@
 **`Tecnologia da Informação`**
 
 ---
-#### Eu me chamo Felipe Colombo, Tenho 20 anos de idade, Amo tecnologia e café!
-#### Sou hackitivista que tem o objetivo de atuar como Analista de Cyber Segurança, Analista de Redes ou Dev. 
+#### Eu me chamo Felipe Colombo, Tenho 21 anos de idade, Amo tecnologia e café!
+#### Sou hackitivista com o objetivo de atuar como Analista de Cyber Segurança, Analista de Redes, Dev ou Hacker Ético. 
 ---
 
 ### 🤖 Linguagens e Tecnologias
@@ -36,23 +36,6 @@
 />
 <img 
     align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="50px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="50px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
- 
-<img 
-    align="left" 
     alt="Python" 
     title="Python"
     width="50px" 
@@ -80,37 +63,50 @@
     title="Claude"
     width="50px" 
     style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" 
-    />
+/>
 <img 
     align="left" 
     alt="Linux" 
     title="Linux"
     width="50px" 
     style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
-/>  
-<img 
+/> 
+<img
     align="left" 
-    alt="KaliLinux" 
-    title="KaliLinux"
+    alt="AWS" 
+    title="AWS"
     width="50px" 
-    style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original-wordmark.svg" 
-    />
-<img 
-    align="left" 
-    alt="windows" 
-    title="windows"
-    width="50px" 
-    style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original-wordmark.svg"
-/>  
-<img 
-    align="left" 
-    alt="Linux" 
-    title="Linux"
-    width="50px" 
-    style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcodespaces/githubcodespaces-original.svg"
+    style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg"
 />
-
-          
+<img 
+    align="left" 
+    alt="Bash" 
+    title="Bash"
+    width="50px" 
+    style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="NPM" 
+    title="NPM"
+    width="50px" 
+    style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg"
+/>
+<img 
+    align="left" 
+    alt="StackoverFlow" 
+    title="StackoverFlow"
+    width="50px" 
+    style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/stackoverflow/stackoverflow-original.svg"
+/>
+<img 
+    align="left" 
+    alt="Supabase" 
+    title="Supabase"
+    width="50px" 
+    style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"
+/>
+#
 #
 
 <p>
