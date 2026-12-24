@@ -1,6 +1,6 @@
 # 👨🏽‍💻 COLOMBO DEV
 
-**`Analista de Segurança da Informação`**
+**`Tecnologia da Informação`**
 
 ---
 #### Eu me chamo Felipe Colombo, Tenho 20 anos de idade, Amo tecnologia e café!
